@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/mayurshinde6636/dsa/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/mayurshinde6636/dsa/tree/master/0004-median-of-two-sorted-arrays) |
 | [0015-3sum](https://github.com/mayurshinde6636/dsa/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/mayurshinde6636/dsa/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mayurshinde6636/dsa/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/mayurshinde6636/dsa/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0219-contains-duplicate-ii](https://github.com/mayurshinde6636/dsa/tree/master/0219-contains-duplicate-ii) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/mayurshinde6636/dsa/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/mayurshinde6636/dsa/tree/master/0016-3sum-closest) |
 | [0414-third-maximum-number](https://github.com/mayurshinde6636/dsa/tree/master/0414-third-maximum-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/mayurshinde6636/dsa/tree/master/0977-squares-of-a-sorted-array) |
 | [2733-neither-minimum-nor-maximum](https://github.com/mayurshinde6636/dsa/tree/master/2733-neither-minimum-nor-maximum) |
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/mayurshinde6636/dsa/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/mayurshinde6636/dsa/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mayurshinde6636/dsa/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/mayurshinde6636/dsa/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/mayurshinde6636/dsa/tree/master/0977-squares-of-a-sorted-array) |
