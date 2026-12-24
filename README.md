@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/mayurshinde6636/dsa/tree/master/0012-integer-to-roman) |
+| [0058-length-of-last-word](https://github.com/mayurshinde6636/dsa/tree/master/0058-length-of-last-word) |
 | [0168-excel-sheet-column-title](https://github.com/mayurshinde6636/dsa/tree/master/0168-excel-sheet-column-title) |
 ## Dynamic Programming
 |  |
