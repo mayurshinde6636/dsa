@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/mayurshinde6636/dsa/tree/master/0168-excel-sheet-column-title) |
 | [0205-isomorphic-strings](https://github.com/mayurshinde6636/dsa/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/mayurshinde6636/dsa/tree/master/0290-word-pattern) |
+| [0344-reverse-string](https://github.com/mayurshinde6636/dsa/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mayurshinde6636/dsa/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/mayurshinde6636/dsa/tree/master/0387-first-unique-character-in-a-string) |
 ## Dynamic Programming
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/mayurshinde6636/dsa/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/mayurshinde6636/dsa/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/mayurshinde6636/dsa/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0344-reverse-string](https://github.com/mayurshinde6636/dsa/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mayurshinde6636/dsa/tree/master/0345-reverse-vowels-of-a-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/mayurshinde6636/dsa/tree/master/0977-squares-of-a-sorted-array) |
 ## Quicksort
