@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/mayurshinde6636/dsa/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/mayurshinde6636/dsa/tree/master/0012-integer-to-roman) |
 | [0219-contains-duplicate-ii](https://github.com/mayurshinde6636/dsa/tree/master/0219-contains-duplicate-ii) |
+| [0290-word-pattern](https://github.com/mayurshinde6636/dsa/tree/master/0290-word-pattern) |
 | [0387-first-unique-character-in-a-string](https://github.com/mayurshinde6636/dsa/tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/mayurshinde6636/dsa/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/mayurshinde6636/dsa/tree/master/2395-find-subarrays-with-equal-sum) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/mayurshinde6636/dsa/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/mayurshinde6636/dsa/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/mayurshinde6636/dsa/tree/master/0168-excel-sheet-column-title) |
+| [0290-word-pattern](https://github.com/mayurshinde6636/dsa/tree/master/0290-word-pattern) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mayurshinde6636/dsa/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/mayurshinde6636/dsa/tree/master/0387-first-unique-character-in-a-string) |
 ## Dynamic Programming
