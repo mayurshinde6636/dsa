@@ -3,29 +3,25 @@ class Solution {
         int left=0;
         int max=-1;
 
-        HashMap<Integer,Integer> map=new HashMap<>();
+       HashMap<Integer,Integer> map=new HashMap<>();
 
-        for(int right=0;right<fruits.length;right++)
+       for(int right=0;right<fruits.length;right++)
+       {
+        map.put(fruits[right],map.getOrDefault(fruits[right],0)+1);
+
+        while(map.size()>2)
         {
-            map.put(fruits[right],map.getOrDefault(fruits[right],0)+1);
-
-            while(map.size()>2)
+            int fruitleft=fruits[left];
+            map.put(fruits[left],map.get(fruits[left])-1);
+            
+            if(map.get(fruitleft)==0)
             {
-                int fruitleft=fruits[left];
-                map.put(fruitleft,map.get(fruitleft)-1);
-
-                if(map.get(fruitleft)==0)
-                {
-                    map.remove(fruitleft);
-                }
-                left++;
-
-
+                map.remove(fruitleft);
             }
-           max=Math.max(max,right-left+1);
-
+            left++;
         }
-        return max;
-        
+        max=Math.max(max,right-left+1);
+       }
+       return max;
     }
 }
