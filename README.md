@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/mayurshinde6636/dsa/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/mayurshinde6636/dsa/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/mayurshinde6636/dsa/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/mayurshinde6636/dsa/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/mayurshinde6636/dsa/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/mayurshinde6636/dsa/tree/master/0219-contains-duplicate-ii) |
 | [0290-word-pattern](https://github.com/mayurshinde6636/dsa/tree/master/0290-word-pattern) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/mayurshinde6636/dsa/tree/master/0012-integer-to-roman) |
 | [0096-unique-binary-search-trees](https://github.com/mayurshinde6636/dsa/tree/master/0096-unique-binary-search-trees) |
 | [0168-excel-sheet-column-title](https://github.com/mayurshinde6636/dsa/tree/master/0168-excel-sheet-column-title) |
+| [0202-happy-number](https://github.com/mayurshinde6636/dsa/tree/master/0202-happy-number) |
 | [3875-construct-uniform-parity-array-i](https://github.com/mayurshinde6636/dsa/tree/master/3875-construct-uniform-parity-array-i) |
 ## String
 |  |
@@ -143,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/mayurshinde6636/dsa/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/mayurshinde6636/dsa/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/mayurshinde6636/dsa/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/mayurshinde6636/dsa/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/mayurshinde6636/dsa/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/mayurshinde6636/dsa/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mayurshinde6636/dsa/tree/master/0345-reverse-vowels-of-a-string) |
@@ -200,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/mayurshinde6636/dsa/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/mayurshinde6636/dsa/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/mayurshinde6636/dsa/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/mayurshinde6636/dsa/tree/master/0287-find-the-duplicate-number) |
 ## Bit Manipulation
 |  |
