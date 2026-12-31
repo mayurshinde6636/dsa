@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/mayurshinde6636/dsa/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/mayurshinde6636/dsa/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/mayurshinde6636/dsa/tree/master/1004-max-consecutive-ones-iii) |
+| [1186-maximum-subarray-sum-with-one-deletion](https://github.com/mayurshinde6636/dsa/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1929-concatenation-of-array](https://github.com/mayurshinde6636/dsa/tree/master/1929-concatenation-of-array) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/mayurshinde6636/dsa/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2733-neither-minimum-nor-maximum](https://github.com/mayurshinde6636/dsa/tree/master/2733-neither-minimum-nor-maximum) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/mayurshinde6636/dsa/tree/master/0053-maximum-subarray) |
 | [0096-unique-binary-search-trees](https://github.com/mayurshinde6636/dsa/tree/master/0096-unique-binary-search-trees) |
 | [0152-maximum-product-subarray](https://github.com/mayurshinde6636/dsa/tree/master/0152-maximum-product-subarray) |
+| [1186-maximum-subarray-sum-with-one-deletion](https://github.com/mayurshinde6636/dsa/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 ## Tree
 |  |
 | ------- |
